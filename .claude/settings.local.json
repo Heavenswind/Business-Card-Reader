@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout 5 bash:*)",
+      "Bash(ipconfig:*)",
+      "Bash(findstr:*)",
+      "Bash(timeout 3 bash:*)",
+      "Bash(python -m venv:*)",
+      "Bash(venvScriptspython -c \"import sys; print(''Python:'', sys.version)\")",
+      "Bash(.venvScriptspython.exe --version)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(timeout 10 cmd:*)",
+      "Bash(exit 0)",
+      "Bash(start \"LLaVA AI Server - Business Card Scanner\" cmd /k \"cd business-card-scanner\\llava-server && python server.py\")",
+      "Bash(dir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
